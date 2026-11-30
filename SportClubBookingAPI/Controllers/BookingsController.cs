@@ -1,11 +1,13 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using SportsClubBookingAPI.DTOs;
 using SportsClubBookingAPI.Services;
+using Microsoft.AspNetCore.Authorization;
 
 namespace SportsClubBookingAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+    [Authorize]
     public class BookingsController : ControllerBase
     {
         private readonly IBookingService _bookingService;
